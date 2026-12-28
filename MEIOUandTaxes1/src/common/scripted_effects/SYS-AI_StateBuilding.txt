@@ -466,6 +466,7 @@ AI_StateBuilding_CE = {
 					}					
 				}
 				Infra_CanCapitol = yes
+				Infra_CanConstruct = yes # refuse payment and order when all slots occupied
 				OR = {
 					AND = {
 						check_key = { lhs = RE_Total value = 200 } #only try to built capitol beyond 3 if really large city
@@ -550,6 +551,7 @@ AI_StateBuilding_CE = {
 		every_owned_province = { # everyowned province where CE cost > 0, Relevance > 0 and Relevance > previous highest stored in event_target:Prov
 			limit = {
 				has_province_flag = CE_Cand
+				Infra_CanConstruct = yes # recheck each selection
 				check_key = { lhs = Tmp_0 value = 0.001 }
 				check_key = { lhs = Tmp_0 which = event_target:Prov }
 			}
@@ -810,6 +812,7 @@ AI_StateBuilding_TryAmenities = {
 	if = {
 		limit = {
 			check_key = { lhs = RE_Total which = Tmp_3 } # Only try to build amenities residents are above the cap*API Setting
+			Infra_CanConstruct = yes # guard all amenities payment and fallback routes
 		}
 
 		set_key = { lhs = Tmp_8 which = Infra_AmenitiesGoal } # get units for next amenities rank			
