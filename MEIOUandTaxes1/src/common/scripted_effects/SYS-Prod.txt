@@ -232,7 +232,10 @@ Prod_SetBuildingIncome = {
         }
 		set_key = { lhs = Prod_S$slot$SpendPrp which = Prod_S$slot$IncomeProd }
 		change_key = { lhs = Prod_S$slot$SpendPrp which = Prod_S$slot$IncomeGold }
-		subtract_key = { lhs = Prod_S$slot$SpendPrp which = Prod_S$slot$Spend }
+        # Current wages and input costs, latest booked (prior census) taxes.
+        subtract_key = { lhs = Prod_S$slot$SpendPrp which = Prod_S$slot$SpendL }
+        subtract_key = { lhs = Prod_S$slot$SpendPrp which = Prod_S$slot$SpendProd }
+        subtract_key = { lhs = Prod_S$slot$SpendPrp which = Prod_S$slot$SpendTax }
 		
 		if = {
 			limit = {
