@@ -3573,8 +3573,10 @@ TN_DoTradeByAmountImport = {
                     DoTradeDisplaySold = { prod = $prod$ amount = $amount$ tradelink = link_id }
                 }
 				
+                # Profit already booked through Public_Tmp5; reuse scratch for tariff while preserving the buyer rate in Public_Tmp0.
+                set_key = { lhs = Public_Tmp7 which = Public_Tmp0 }
 				event_target:Prov = {
-                    # Public_Tmp7: Excess profit per-good earned by conductor (half of conductor's sector price minus total import cost)
+                    # Public_Tmp7: Actual tariff per-good (half of conductor's sector price minus total import cost)
 					set_key = { lhs = Public_Tmp7 which = PREV }
 					set_key = { lhs = $amount$ which = PREV }
                     
@@ -3605,7 +3607,7 @@ TN_DoTradeByAmountImport = {
 								owned_by = PREV
 							}
 						}                       
-                        #set_key = { lhs = Public_Tmp7 which = PREV } # Removed by jark 2024-03-30: this is already set above
+                        # Public_Tmp7 already holds actual per-unit tariff copied from seller.
 						multiply_key = { lhs = Public_Tmp7 which = $amount$ }
 						change_key = { lhs = Tariff_Income which = Public_Tmp7 }
 					}
