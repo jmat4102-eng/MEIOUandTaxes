@@ -1749,7 +1749,6 @@ Infra_DoSpend = {
 			}
 			set_key = { lhs = Tmp_7 which = BU_Prp$type$ }
 			multiply_key = { lhs = Tmp_7 value = 0.01 }
-			multiply_key = { lhs = Tmp_7 which = Building_$type$Spend }
 			
 			if = {
 				limit = {
@@ -1788,6 +1787,8 @@ Infra_DoSpend = {
 				}
 				set_key = { lhs = Tmp_7 value = $BU$ } # unused
 			}
+			# Convert state contribution weight to ducats only after comparing minimum fractions.
+			multiply_key = { lhs = Tmp_7 which = Building_$type$Spend }
 			if = {
 				limit = {
 					has_global_flag = POP_Sim
