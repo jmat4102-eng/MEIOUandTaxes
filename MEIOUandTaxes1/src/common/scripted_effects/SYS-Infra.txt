@@ -2370,7 +2370,8 @@ Infra_CheckInfra = {
             limit = {
                 OR = {
                     has_province_flag = Infra_$type$100 # Fully funded by the province
-                    [[StateFunded] always = $StateFunded$ ] # State-funded infrastructure
+                    [[StateFunded] always = $StateFunded$ ]
+                    [[StateBased] AND = { always = $StateBased$ is_capital = yes } ] # State-funded infrastructure
                 }
             }
             set_key = { lhs = Tmp_1 value = 100 } # Full maintenance resources are available
@@ -2487,6 +2488,7 @@ Infra_SetMaintInfra = {
 				OR = {
 					has_province_flag = Infra_$type$100
 					[[StateFunded] always = $StateFunded$ ]
+                    [[StateBased] AND = { always = $StateBased$ is_capital = yes } ]
 				}
             }
             [[prod1] change_key = { lhs = Infra_State$prod1$ which = Infra_Cost$prod1$ }]
