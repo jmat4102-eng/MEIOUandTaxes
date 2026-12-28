@@ -1738,6 +1738,14 @@ Prod_SetSizeCur = {
 
         multiply_key = { lhs = Prod_S$slot$SizeCur which = Prod_S$slot$Size }
 		multiply_key = { lhs = Prod_S$slot$SizeCur value = 0.01 }
+        # Prior operating readiness, recorded before nominal capacity changes.
+        # Raw per-slot variable is moved and cleared with the slot.
+        set_variable = { which = m90_ready_$slot$ value = 0 }
+        if = {
+            limit = { check_key = { lhs = Prod_S$slot$Size value = 0.001 } }
+            set_var_from_key = { var = m90_ready_$slot$ key = Prod_S$slot$SizeCur }
+            divide_var_by_key = { var = m90_ready_$slot$ key = Prod_S$slot$Size }
+        }
     }
 }
 Prod_SetDmnd = {

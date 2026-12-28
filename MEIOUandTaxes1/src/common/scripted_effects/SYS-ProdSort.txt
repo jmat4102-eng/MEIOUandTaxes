@@ -367,6 +367,7 @@ Prod_SortMove0to1 = {
 	set_key = { lhs = Prod_S1SplyT9 which = Prod_S0SplyT9 }
 	set_key = { lhs = Prod_S1Throughput which = Prod_S0Throughput }
 	set_key = { lhs = Prod_S1ThroughputD which = Prod_S0ThroughputD }
+	set_variable = { which = m90_ready_1 which = m90_ready_0 }
 	set_key = { lhs = Prod_S1Wealth which = Prod_S0Wealth }
 	set_key = { lhs = Prod_S1Weight which = Prod_S0Weight }
 	if = { limit = { has_province_flag = Prod_S0 } set_province_flag = Prod_S1 }
@@ -632,6 +633,7 @@ Prod_SortMove1to0 = {
 	set_key = { lhs = Prod_S0SplyT9 which = Prod_S1SplyT9 }
 	set_key = { lhs = Prod_S0Throughput which = Prod_S1Throughput }
 	set_key = { lhs = Prod_S0ThroughputD which = Prod_S1ThroughputD }
+	set_variable = { which = m90_ready_0 which = m90_ready_1 }
 	set_key = { lhs = Prod_S0Wealth which = Prod_S1Wealth }
 	set_key = { lhs = Prod_S0Weight which = Prod_S1Weight }
 	if = { limit = { has_province_flag = Prod_S1 } set_province_flag = Prod_S0 }
@@ -897,6 +899,7 @@ Prod_SortMove1to2 = {
 	set_key = { lhs = Prod_S2SplyT9 which = Prod_S1SplyT9 }
 	set_key = { lhs = Prod_S2Throughput which = Prod_S1Throughput }
 	set_key = { lhs = Prod_S2ThroughputD which = Prod_S1ThroughputD }
+	set_variable = { which = m90_ready_2 which = m90_ready_1 }
 	set_key = { lhs = Prod_S2Wealth which = Prod_S1Wealth }
 	set_key = { lhs = Prod_S2Weight which = Prod_S1Weight }
 	if = { limit = { has_province_flag = Prod_S1 } set_province_flag = Prod_S2 }
@@ -1162,6 +1165,7 @@ Prod_SortMove2to1 = {
 	set_key = { lhs = Prod_S1SplyT9 which = Prod_S2SplyT9 }
 	set_key = { lhs = Prod_S1Throughput which = Prod_S2Throughput }
 	set_key = { lhs = Prod_S1ThroughputD which = Prod_S2ThroughputD }
+	set_variable = { which = m90_ready_1 which = m90_ready_2 }
 	set_key = { lhs = Prod_S1Wealth which = Prod_S2Wealth }
 	set_key = { lhs = Prod_S1Weight which = Prod_S2Weight }
 	if = { limit = { has_province_flag = Prod_S2 } set_province_flag = Prod_S1 }
@@ -1427,6 +1431,7 @@ Prod_SortMove2to3 = {
 	set_key = { lhs = Prod_S3SplyT9 which = Prod_S2SplyT9 }
 	set_key = { lhs = Prod_S3Throughput which = Prod_S2Throughput }
 	set_key = { lhs = Prod_S3ThroughputD which = Prod_S2ThroughputD }
+	set_variable = { which = m90_ready_3 which = m90_ready_2 }
 	set_key = { lhs = Prod_S3Wealth which = Prod_S2Wealth }
 	set_key = { lhs = Prod_S3Weight which = Prod_S2Weight }
 	if = { limit = { has_province_flag = Prod_S2 } set_province_flag = Prod_S3 }
@@ -1692,6 +1697,7 @@ Prod_SortMove3to2 = {
 	set_key = { lhs = Prod_S2SplyT9 which = Prod_S3SplyT9 }
 	set_key = { lhs = Prod_S2Throughput which = Prod_S3Throughput }
 	set_key = { lhs = Prod_S2ThroughputD which = Prod_S3ThroughputD }
+	set_variable = { which = m90_ready_2 which = m90_ready_3 }
 	set_key = { lhs = Prod_S2Wealth which = Prod_S3Wealth }
 	set_key = { lhs = Prod_S2Weight which = Prod_S3Weight }
 	if = { limit = { has_province_flag = Prod_S3 } set_province_flag = Prod_S2 }
@@ -1957,6 +1963,7 @@ Prod_SortMove3to4 = {
 	set_key = { lhs = Prod_S4SplyT9 which = Prod_S3SplyT9 }
 	set_key = { lhs = Prod_S4Throughput which = Prod_S3Throughput }
 	set_key = { lhs = Prod_S4ThroughputD which = Prod_S3ThroughputD }
+	set_variable = { which = m90_ready_4 which = m90_ready_3 }
 	set_key = { lhs = Prod_S4Wealth which = Prod_S3Wealth }
 	set_key = { lhs = Prod_S4Weight which = Prod_S3Weight }
 	if = { limit = { has_province_flag = Prod_S3 } set_province_flag = Prod_S4 }
@@ -2222,6 +2229,7 @@ Prod_SortMove4to3 = {
 	set_key = { lhs = Prod_S3SplyT9 which = Prod_S4SplyT9 }
 	set_key = { lhs = Prod_S3Throughput which = Prod_S4Throughput }
 	set_key = { lhs = Prod_S3ThroughputD which = Prod_S4ThroughputD }
+	set_variable = { which = m90_ready_3 which = m90_ready_4 }
 	set_key = { lhs = Prod_S3Wealth which = Prod_S4Wealth }
 	set_key = { lhs = Prod_S3Weight which = Prod_S4Weight }
 	if = { limit = { has_province_flag = Prod_S4 } set_province_flag = Prod_S3 }
@@ -2487,6 +2495,7 @@ Prod_SortMove4to5 = {
 	set_key = { lhs = Prod_S5SplyT9 which = Prod_S4SplyT9 }
 	set_key = { lhs = Prod_S5Throughput which = Prod_S4Throughput }
 	set_key = { lhs = Prod_S5ThroughputD which = Prod_S4ThroughputD }
+	set_variable = { which = m90_ready_5 which = m90_ready_4 }
 	set_key = { lhs = Prod_S5Wealth which = Prod_S4Wealth }
 	set_key = { lhs = Prod_S5Weight which = Prod_S4Weight }
 	if = { limit = { has_province_flag = Prod_S4 } set_province_flag = Prod_S5 }
@@ -2752,6 +2761,7 @@ Prod_SortMove5to4 = {
 	set_key = { lhs = Prod_S4SplyT9 which = Prod_S5SplyT9 }
 	set_key = { lhs = Prod_S4Throughput which = Prod_S5Throughput }
 	set_key = { lhs = Prod_S4ThroughputD which = Prod_S5ThroughputD }
+	set_variable = { which = m90_ready_4 which = m90_ready_5 }
 	set_key = { lhs = Prod_S4Wealth which = Prod_S5Wealth }
 	set_key = { lhs = Prod_S4Weight which = Prod_S5Weight }
 	if = { limit = { has_province_flag = Prod_S5 } set_province_flag = Prod_S4 }
@@ -3017,6 +3027,7 @@ Prod_SortMove5to6 = {
 	set_key = { lhs = Prod_S6SplyT9 which = Prod_S5SplyT9 }
 	set_key = { lhs = Prod_S6Throughput which = Prod_S5Throughput }
 	set_key = { lhs = Prod_S6ThroughputD which = Prod_S5ThroughputD }
+	set_variable = { which = m90_ready_6 which = m90_ready_5 }
 	set_key = { lhs = Prod_S6Wealth which = Prod_S5Wealth }
 	set_key = { lhs = Prod_S6Weight which = Prod_S5Weight }
 	if = { limit = { has_province_flag = Prod_S5 } set_province_flag = Prod_S6 }
@@ -3282,6 +3293,7 @@ Prod_SortMove6to5 = {
 	set_key = { lhs = Prod_S5SplyT9 which = Prod_S6SplyT9 }
 	set_key = { lhs = Prod_S5Throughput which = Prod_S6Throughput }
 	set_key = { lhs = Prod_S5ThroughputD which = Prod_S6ThroughputD }
+	set_variable = { which = m90_ready_5 which = m90_ready_6 }
 	set_key = { lhs = Prod_S5Wealth which = Prod_S6Wealth }
 	set_key = { lhs = Prod_S5Weight which = Prod_S6Weight }
 	if = { limit = { has_province_flag = Prod_S6 } set_province_flag = Prod_S5 }
@@ -3547,6 +3559,7 @@ Prod_SortMove6to7 = {
 	set_key = { lhs = Prod_S7SplyT9 which = Prod_S6SplyT9 }
 	set_key = { lhs = Prod_S7Throughput which = Prod_S6Throughput }
 	set_key = { lhs = Prod_S7ThroughputD which = Prod_S6ThroughputD }
+	set_variable = { which = m90_ready_7 which = m90_ready_6 }
 	set_key = { lhs = Prod_S7Wealth which = Prod_S6Wealth }
 	set_key = { lhs = Prod_S7Weight which = Prod_S6Weight }
 	if = { limit = { has_province_flag = Prod_S6 } set_province_flag = Prod_S7 }
@@ -3812,6 +3825,7 @@ Prod_SortMove7to6 = {
 	set_key = { lhs = Prod_S6SplyT9 which = Prod_S7SplyT9 }
 	set_key = { lhs = Prod_S6Throughput which = Prod_S7Throughput }
 	set_key = { lhs = Prod_S6ThroughputD which = Prod_S7ThroughputD }
+	set_variable = { which = m90_ready_6 which = m90_ready_7 }
 	set_key = { lhs = Prod_S6Wealth which = Prod_S7Wealth }
 	set_key = { lhs = Prod_S6Weight which = Prod_S7Weight }
 	if = { limit = { has_province_flag = Prod_S7 } set_province_flag = Prod_S6 }
@@ -4077,6 +4091,7 @@ Prod_SortMove7to8 = {
 	set_key = { lhs = Prod_S8SplyT9 which = Prod_S7SplyT9 }
 	set_key = { lhs = Prod_S8Throughput which = Prod_S7Throughput }
 	set_key = { lhs = Prod_S8ThroughputD which = Prod_S7ThroughputD }
+	set_variable = { which = m90_ready_8 which = m90_ready_7 }
 	set_key = { lhs = Prod_S8Wealth which = Prod_S7Wealth }
 	set_key = { lhs = Prod_S8Weight which = Prod_S7Weight }
 	if = { limit = { has_province_flag = Prod_S7 } set_province_flag = Prod_S8 }
@@ -4342,6 +4357,7 @@ Prod_SortMove8to7 = {
 	set_key = { lhs = Prod_S7SplyT9 which = Prod_S8SplyT9 }
 	set_key = { lhs = Prod_S7Throughput which = Prod_S8Throughput }
 	set_key = { lhs = Prod_S7ThroughputD which = Prod_S8ThroughputD }
+	set_variable = { which = m90_ready_7 which = m90_ready_8 }
 	set_key = { lhs = Prod_S7Wealth which = Prod_S8Wealth }
 	set_key = { lhs = Prod_S7Weight which = Prod_S8Weight }
 	if = { limit = { has_province_flag = Prod_S8 } set_province_flag = Prod_S7 }
@@ -4607,6 +4623,7 @@ Prod_SortMove8to9 = {
 	set_key = { lhs = Prod_S9SplyT9 which = Prod_S8SplyT9 }
 	set_key = { lhs = Prod_S9Throughput which = Prod_S8Throughput }
 	set_key = { lhs = Prod_S9ThroughputD which = Prod_S8ThroughputD }
+	set_variable = { which = m90_ready_9 which = m90_ready_8 }
 	set_key = { lhs = Prod_S9Wealth which = Prod_S8Wealth }
 	set_key = { lhs = Prod_S9Weight which = Prod_S8Weight }
 	if = { limit = { has_province_flag = Prod_S8 } set_province_flag = Prod_S9 }
@@ -4872,6 +4889,7 @@ Prod_SortMove9to8 = {
 	set_key = { lhs = Prod_S8SplyT9 which = Prod_S9SplyT9 }
 	set_key = { lhs = Prod_S8Throughput which = Prod_S9Throughput }
 	set_key = { lhs = Prod_S8ThroughputD which = Prod_S9ThroughputD }
+	set_variable = { which = m90_ready_8 which = m90_ready_9 }
 	set_key = { lhs = Prod_S8Wealth which = Prod_S9Wealth }
 	set_key = { lhs = Prod_S8Weight which = Prod_S9Weight }
 	if = { limit = { has_province_flag = Prod_S9 } set_province_flag = Prod_S8 }
@@ -5137,6 +5155,7 @@ Prod_SortMove9to10 = {
 	set_key = { lhs = Prod_S10SplyT9 which = Prod_S9SplyT9 }
 	set_key = { lhs = Prod_S10Throughput which = Prod_S9Throughput }
 	set_key = { lhs = Prod_S10ThroughputD which = Prod_S9ThroughputD }
+	set_variable = { which = m90_ready_10 which = m90_ready_9 }
 	set_key = { lhs = Prod_S10Wealth which = Prod_S9Wealth }
 	set_key = { lhs = Prod_S10Weight which = Prod_S9Weight }
 	if = { limit = { has_province_flag = Prod_S9 } set_province_flag = Prod_S10 }
@@ -5402,6 +5421,7 @@ Prod_SortMove10to9 = {
 	set_key = { lhs = Prod_S9SplyT9 which = Prod_S10SplyT9 }
 	set_key = { lhs = Prod_S9Throughput which = Prod_S10Throughput }
 	set_key = { lhs = Prod_S9ThroughputD which = Prod_S10ThroughputD }
+	set_variable = { which = m90_ready_9 which = m90_ready_10 }
 	set_key = { lhs = Prod_S9Wealth which = Prod_S10Wealth }
 	set_key = { lhs = Prod_S9Weight which = Prod_S10Weight }
 	if = { limit = { has_province_flag = Prod_S10 } set_province_flag = Prod_S9 }
@@ -5667,6 +5687,7 @@ Prod_SortMove10to11 = {
 	set_key = { lhs = Prod_S11SplyT9 which = Prod_S10SplyT9 }
 	set_key = { lhs = Prod_S11Throughput which = Prod_S10Throughput }
 	set_key = { lhs = Prod_S11ThroughputD which = Prod_S10ThroughputD }
+	set_variable = { which = m90_ready_11 which = m90_ready_10 }
 	set_key = { lhs = Prod_S11Wealth which = Prod_S10Wealth }
 	set_key = { lhs = Prod_S11Weight which = Prod_S10Weight }
 	if = { limit = { has_province_flag = Prod_S10 } set_province_flag = Prod_S11 }
@@ -5932,6 +5953,7 @@ Prod_SortMove11to10 = {
 	set_key = { lhs = Prod_S10SplyT9 which = Prod_S11SplyT9 }
 	set_key = { lhs = Prod_S10Throughput which = Prod_S11Throughput }
 	set_key = { lhs = Prod_S10ThroughputD which = Prod_S11ThroughputD }
+	set_variable = { which = m90_ready_10 which = m90_ready_11 }
 	set_key = { lhs = Prod_S10Wealth which = Prod_S11Wealth }
 	set_key = { lhs = Prod_S10Weight which = Prod_S11Weight }
 	if = { limit = { has_province_flag = Prod_S11 } set_province_flag = Prod_S10 }
@@ -6197,6 +6219,7 @@ Prod_SortMove11to12 = {
 	set_key = { lhs = Prod_S12SplyT9 which = Prod_S11SplyT9 }
 	set_key = { lhs = Prod_S12Throughput which = Prod_S11Throughput }
 	set_key = { lhs = Prod_S12ThroughputD which = Prod_S11ThroughputD }
+	set_variable = { which = m90_ready_12 which = m90_ready_11 }
 	set_key = { lhs = Prod_S12Wealth which = Prod_S11Wealth }
 	set_key = { lhs = Prod_S12Weight which = Prod_S11Weight }
 	if = { limit = { has_province_flag = Prod_S11 } set_province_flag = Prod_S12 }
@@ -6462,6 +6485,7 @@ Prod_SortMove12to11 = {
 	set_key = { lhs = Prod_S11SplyT9 which = Prod_S12SplyT9 }
 	set_key = { lhs = Prod_S11Throughput which = Prod_S12Throughput }
 	set_key = { lhs = Prod_S11ThroughputD which = Prod_S12ThroughputD }
+	set_variable = { which = m90_ready_11 which = m90_ready_12 }
 	set_key = { lhs = Prod_S11Wealth which = Prod_S12Wealth }
 	set_key = { lhs = Prod_S11Weight which = Prod_S12Weight }
 	if = { limit = { has_province_flag = Prod_S12 } set_province_flag = Prod_S11 }
@@ -6727,6 +6751,7 @@ Prod_SortMove12to13 = {
 	set_key = { lhs = Prod_S13SplyT9 which = Prod_S12SplyT9 }
 	set_key = { lhs = Prod_S13Throughput which = Prod_S12Throughput }
 	set_key = { lhs = Prod_S13ThroughputD which = Prod_S12ThroughputD }
+	set_variable = { which = m90_ready_13 which = m90_ready_12 }
 	set_key = { lhs = Prod_S13Wealth which = Prod_S12Wealth }
 	set_key = { lhs = Prod_S13Weight which = Prod_S12Weight }
 	if = { limit = { has_province_flag = Prod_S12 } set_province_flag = Prod_S13 }
@@ -6992,6 +7017,7 @@ Prod_SortMove13to12 = {
 	set_key = { lhs = Prod_S12SplyT9 which = Prod_S13SplyT9 }
 	set_key = { lhs = Prod_S12Throughput which = Prod_S13Throughput }
 	set_key = { lhs = Prod_S12ThroughputD which = Prod_S13ThroughputD }
+	set_variable = { which = m90_ready_12 which = m90_ready_13 }
 	set_key = { lhs = Prod_S12Wealth which = Prod_S13Wealth }
 	set_key = { lhs = Prod_S12Weight which = Prod_S13Weight }
 	if = { limit = { has_province_flag = Prod_S13 } set_province_flag = Prod_S12 }
@@ -7257,6 +7283,7 @@ Prod_SortMove13to14 = {
 	set_key = { lhs = Prod_S14SplyT9 which = Prod_S13SplyT9 }
 	set_key = { lhs = Prod_S14Throughput which = Prod_S13Throughput }
 	set_key = { lhs = Prod_S14ThroughputD which = Prod_S13ThroughputD }
+	set_variable = { which = m90_ready_14 which = m90_ready_13 }
 	set_key = { lhs = Prod_S14Wealth which = Prod_S13Wealth }
 	set_key = { lhs = Prod_S14Weight which = Prod_S13Weight }
 	if = { limit = { has_province_flag = Prod_S13 } set_province_flag = Prod_S14 }
@@ -7522,6 +7549,7 @@ Prod_SortMove14to13 = {
 	set_key = { lhs = Prod_S13SplyT9 which = Prod_S14SplyT9 }
 	set_key = { lhs = Prod_S13Throughput which = Prod_S14Throughput }
 	set_key = { lhs = Prod_S13ThroughputD which = Prod_S14ThroughputD }
+	set_variable = { which = m90_ready_13 which = m90_ready_14 }
 	set_key = { lhs = Prod_S13Wealth which = Prod_S14Wealth }
 	set_key = { lhs = Prod_S13Weight which = Prod_S14Weight }
 	if = { limit = { has_province_flag = Prod_S14 } set_province_flag = Prod_S13 }
@@ -7787,6 +7815,7 @@ Prod_SortMove14to15 = {
 	set_key = { lhs = Prod_S15SplyT9 which = Prod_S14SplyT9 }
 	set_key = { lhs = Prod_S15Throughput which = Prod_S14Throughput }
 	set_key = { lhs = Prod_S15ThroughputD which = Prod_S14ThroughputD }
+	set_variable = { which = m90_ready_15 which = m90_ready_14 }
 	set_key = { lhs = Prod_S15Wealth which = Prod_S14Wealth }
 	set_key = { lhs = Prod_S15Weight which = Prod_S14Weight }
 	if = { limit = { has_province_flag = Prod_S14 } set_province_flag = Prod_S15 }
@@ -8052,6 +8081,7 @@ Prod_SortMove15to14 = {
 	set_key = { lhs = Prod_S14SplyT9 which = Prod_S15SplyT9 }
 	set_key = { lhs = Prod_S14Throughput which = Prod_S15Throughput }
 	set_key = { lhs = Prod_S14ThroughputD which = Prod_S15ThroughputD }
+	set_variable = { which = m90_ready_14 which = m90_ready_15 }
 	set_key = { lhs = Prod_S14Wealth which = Prod_S15Wealth }
 	set_key = { lhs = Prod_S14Weight which = Prod_S15Weight }
 	if = { limit = { has_province_flag = Prod_S15 } set_province_flag = Prod_S14 }
@@ -8317,6 +8347,7 @@ Prod_SortClear0 = {
 	set_key = { lhs = Prod_S0SplyT9 value = 0 }
 	set_key = { lhs = Prod_S0Throughput value = 0 }
 	set_key = { lhs = Prod_S0ThroughputD value = 0 }
+	set_variable = { which = m90_ready_0 value = 0 }
 	set_key = { lhs = Prod_S0Wealth value = 0 }
 	set_key = { lhs = Prod_S0Weight value = 0 }
 	clr_province_flag = Prod_S0
@@ -8573,6 +8604,7 @@ Prod_SortClear1 = {
 	set_key = { lhs = Prod_S1SplyT9 value = 0 }
 	set_key = { lhs = Prod_S1Throughput value = 0 }
 	set_key = { lhs = Prod_S1ThroughputD value = 0 }
+	set_variable = { which = m90_ready_1 value = 0 }
 	set_key = { lhs = Prod_S1Wealth value = 0 }
 	set_key = { lhs = Prod_S1Weight value = 0 }
 	clr_province_flag = Prod_S1
@@ -8829,6 +8861,7 @@ Prod_SortClear2 = {
 	set_key = { lhs = Prod_S2SplyT9 value = 0 }
 	set_key = { lhs = Prod_S2Throughput value = 0 }
 	set_key = { lhs = Prod_S2ThroughputD value = 0 }
+	set_variable = { which = m90_ready_2 value = 0 }
 	set_key = { lhs = Prod_S2Wealth value = 0 }
 	set_key = { lhs = Prod_S2Weight value = 0 }
 	clr_province_flag = Prod_S2
@@ -9085,6 +9118,7 @@ Prod_SortClear3 = {
 	set_key = { lhs = Prod_S3SplyT9 value = 0 }
 	set_key = { lhs = Prod_S3Throughput value = 0 }
 	set_key = { lhs = Prod_S3ThroughputD value = 0 }
+	set_variable = { which = m90_ready_3 value = 0 }
 	set_key = { lhs = Prod_S3Wealth value = 0 }
 	set_key = { lhs = Prod_S3Weight value = 0 }
 	clr_province_flag = Prod_S3
@@ -9341,6 +9375,7 @@ Prod_SortClear4 = {
 	set_key = { lhs = Prod_S4SplyT9 value = 0 }
 	set_key = { lhs = Prod_S4Throughput value = 0 }
 	set_key = { lhs = Prod_S4ThroughputD value = 0 }
+	set_variable = { which = m90_ready_4 value = 0 }
 	set_key = { lhs = Prod_S4Wealth value = 0 }
 	set_key = { lhs = Prod_S4Weight value = 0 }
 	clr_province_flag = Prod_S4
@@ -9597,6 +9632,7 @@ Prod_SortClear5 = {
 	set_key = { lhs = Prod_S5SplyT9 value = 0 }
 	set_key = { lhs = Prod_S5Throughput value = 0 }
 	set_key = { lhs = Prod_S5ThroughputD value = 0 }
+	set_variable = { which = m90_ready_5 value = 0 }
 	set_key = { lhs = Prod_S5Wealth value = 0 }
 	set_key = { lhs = Prod_S5Weight value = 0 }
 	clr_province_flag = Prod_S5
@@ -9853,6 +9889,7 @@ Prod_SortClear6 = {
 	set_key = { lhs = Prod_S6SplyT9 value = 0 }
 	set_key = { lhs = Prod_S6Throughput value = 0 }
 	set_key = { lhs = Prod_S6ThroughputD value = 0 }
+	set_variable = { which = m90_ready_6 value = 0 }
 	set_key = { lhs = Prod_S6Wealth value = 0 }
 	set_key = { lhs = Prod_S6Weight value = 0 }
 	clr_province_flag = Prod_S6
@@ -10109,6 +10146,7 @@ Prod_SortClear7 = {
 	set_key = { lhs = Prod_S7SplyT9 value = 0 }
 	set_key = { lhs = Prod_S7Throughput value = 0 }
 	set_key = { lhs = Prod_S7ThroughputD value = 0 }
+	set_variable = { which = m90_ready_7 value = 0 }
 	set_key = { lhs = Prod_S7Wealth value = 0 }
 	set_key = { lhs = Prod_S7Weight value = 0 }
 	clr_province_flag = Prod_S7
@@ -10365,6 +10403,7 @@ Prod_SortClear8 = {
 	set_key = { lhs = Prod_S8SplyT9 value = 0 }
 	set_key = { lhs = Prod_S8Throughput value = 0 }
 	set_key = { lhs = Prod_S8ThroughputD value = 0 }
+	set_variable = { which = m90_ready_8 value = 0 }
 	set_key = { lhs = Prod_S8Wealth value = 0 }
 	set_key = { lhs = Prod_S8Weight value = 0 }
 	clr_province_flag = Prod_S8
@@ -10621,6 +10660,7 @@ Prod_SortClear9 = {
 	set_key = { lhs = Prod_S9SplyT9 value = 0 }
 	set_key = { lhs = Prod_S9Throughput value = 0 }
 	set_key = { lhs = Prod_S9ThroughputD value = 0 }
+	set_variable = { which = m90_ready_9 value = 0 }
 	set_key = { lhs = Prod_S9Wealth value = 0 }
 	set_key = { lhs = Prod_S9Weight value = 0 }
 	clr_province_flag = Prod_S9
@@ -10877,6 +10917,7 @@ Prod_SortClear10 = {
 	set_key = { lhs = Prod_S10SplyT9 value = 0 }
 	set_key = { lhs = Prod_S10Throughput value = 0 }
 	set_key = { lhs = Prod_S10ThroughputD value = 0 }
+	set_variable = { which = m90_ready_10 value = 0 }
 	set_key = { lhs = Prod_S10Wealth value = 0 }
 	set_key = { lhs = Prod_S10Weight value = 0 }
 	clr_province_flag = Prod_S10
@@ -11133,6 +11174,7 @@ Prod_SortClear11 = {
 	set_key = { lhs = Prod_S11SplyT9 value = 0 }
 	set_key = { lhs = Prod_S11Throughput value = 0 }
 	set_key = { lhs = Prod_S11ThroughputD value = 0 }
+	set_variable = { which = m90_ready_11 value = 0 }
 	set_key = { lhs = Prod_S11Wealth value = 0 }
 	set_key = { lhs = Prod_S11Weight value = 0 }
 	clr_province_flag = Prod_S11
@@ -11389,6 +11431,7 @@ Prod_SortClear12 = {
 	set_key = { lhs = Prod_S12SplyT9 value = 0 }
 	set_key = { lhs = Prod_S12Throughput value = 0 }
 	set_key = { lhs = Prod_S12ThroughputD value = 0 }
+	set_variable = { which = m90_ready_12 value = 0 }
 	set_key = { lhs = Prod_S12Wealth value = 0 }
 	set_key = { lhs = Prod_S12Weight value = 0 }
 	clr_province_flag = Prod_S12
@@ -11645,6 +11688,7 @@ Prod_SortClear13 = {
 	set_key = { lhs = Prod_S13SplyT9 value = 0 }
 	set_key = { lhs = Prod_S13Throughput value = 0 }
 	set_key = { lhs = Prod_S13ThroughputD value = 0 }
+	set_variable = { which = m90_ready_13 value = 0 }
 	set_key = { lhs = Prod_S13Wealth value = 0 }
 	set_key = { lhs = Prod_S13Weight value = 0 }
 	clr_province_flag = Prod_S13
@@ -11901,6 +11945,7 @@ Prod_SortClear14 = {
 	set_key = { lhs = Prod_S14SplyT9 value = 0 }
 	set_key = { lhs = Prod_S14Throughput value = 0 }
 	set_key = { lhs = Prod_S14ThroughputD value = 0 }
+	set_variable = { which = m90_ready_14 value = 0 }
 	set_key = { lhs = Prod_S14Wealth value = 0 }
 	set_key = { lhs = Prod_S14Weight value = 0 }
 	clr_province_flag = Prod_S14
@@ -12157,6 +12202,7 @@ Prod_SortClear15 = {
 	set_key = { lhs = Prod_S15SplyT9 value = 0 }
 	set_key = { lhs = Prod_S15Throughput value = 0 }
 	set_key = { lhs = Prod_S15ThroughputD value = 0 }
+	set_variable = { which = m90_ready_15 value = 0 }
 	set_key = { lhs = Prod_S15Wealth value = 0 }
 	set_key = { lhs = Prod_S15Weight value = 0 }
 	clr_province_flag = Prod_S15

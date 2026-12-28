@@ -661,8 +661,16 @@ Infra_SetMaintHelper = {
 						
 					}
 					### Add a throughput factor
-					set_key = { lhs = Tmp_3 which = Prod_S$slot$SizeCur }
-					divide_key = { lhs = Tmp_3 which = Prod_S$slot$Size }
+					# Prior operating readiness must use the prior denominator.
+					# Retain native startup behavior if no positive stored readiness.
+					if = {
+						limit = { check_variable = { which = m90_ready_$slot$ value = 0.001 } }
+						set_key_from_var = { key = Tmp_3 var = m90_ready_$slot$ }
+					}
+					else = {
+						set_key = { lhs = Tmp_3 which = Prod_S$slot$SizeCur }
+						divide_key = { lhs = Tmp_3 which = Prod_S$slot$Size }
+					}
 
 					if = {
 						limit = { 
