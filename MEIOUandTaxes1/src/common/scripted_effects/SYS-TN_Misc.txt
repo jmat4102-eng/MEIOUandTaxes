@@ -453,6 +453,12 @@ TN_GetDmndWorkerDirect = {
                 set_key = { lhs = Tmp_1 which = $class$_BudgetFulfil }
                 divide_key = { lhs = Tmp_1 which = $BasePrice$ }
                 ### make this our new Tmp_1, the total amount of food in our budget
+                # Keep the fraction aligned with the actual quantity that can be paid for.
+                if = {
+                    limit = { check_key = { lhs = Tmp_3 value = 0.001 } }
+                    set_key = { lhs = Tmp_5 which = Tmp_1 }
+                    divide_key = { lhs = Tmp_5 which = Tmp_3 }
+                }
             }
 
             set_key = { lhs = $class$_DirectBuy$good$ which = Tmp_1 }
@@ -540,6 +546,12 @@ TN_GetDmndEliteDirect = {
                 set_key = { lhs = Tmp_1 which = Tmp_6 }
                 divide_key = { lhs = Tmp_1 which = $BasePrice$ }
                 ### make this our new Tmp_1, the total amount of food in our budget
+                # Adjust only the affordable portion of this worker's produce.
+                if = {
+                    limit = { check_key = { lhs = Tmp_3 value = 0.001 } }
+                    set_key = { lhs = Tmp_0 which = Tmp_1 }
+                    divide_key = { lhs = Tmp_0 which = Tmp_3 }
+                }
             }
 
             set_key = { lhs = $class$_DirectBuyFrom$worker$$good$ which = Tmp_1 } ### set it to Tmp_1, the total amount of food we can buy
