@@ -2060,50 +2060,52 @@ Infra_DoShare = { # calculate share of each player in %
 	change_key = { lhs = Tmp_0 which = Building_$type$ShareCL }
 	change_key = { lhs = Tmp_0 which = Building_$type$ShareBU }
 	
-	if = {
-		limit = {
-			check_key = { lhs = Tmp_0 value = 0.001 }
-		}
-		set_key = { lhs = SF_$type$ which = Building_$type$ShareSF }
-		set_key = { lhs = RE_$type$ which = Building_$type$ShareRE }
-		set_key = { lhs = NM_$type$ which = Building_$type$ShareNM }
-		set_key = { lhs = NO_$type$ which = Building_$type$ShareNO }
-		set_key = { lhs = BG_$type$ which = Building_$type$ShareBG }
-		set_key = { lhs = CL_$type$ which = Building_$type$ShareCL }
-		set_key = { lhs = BU_$type$ which = Building_$type$ShareBU }
-		
-		multiply_key = { lhs = SF_$type$ value = 0.1 } #divide_key = { lhs = SF_$type$ value = 10 }
-		multiply_key = { lhs = RE_$type$ value = 0.1 } #divide_key = { lhs = RE_$type$ value = 10 }
-		multiply_key = { lhs = NM_$type$ value = 0.1 } #divide_key = { lhs = NM_$type$ value = 10 }
-		multiply_key = { lhs = NO_$type$ value = 0.1 } #divide_key = { lhs = NO_$type$ value = 10 }
-		multiply_key = { lhs = BG_$type$ value = 0.1 } #divide_key = { lhs = BG_$type$ value = 10 }
-		multiply_key = { lhs = CL_$type$ value = 0.1 } #divide_key = { lhs = CL_$type$ value = 10 }
-		multiply_key = { lhs = BU_$type$ value = 0.1 } #divide_key = { lhs = BU_$type$ value = 10 }		
-		
-		multiply_key = { lhs = SF_$type$ which = Building_$type$ }
-		multiply_key = { lhs = RE_$type$ which = Building_$type$ }
-		multiply_key = { lhs = NM_$type$ which = Building_$type$ }
-		multiply_key = { lhs = NO_$type$ which = Building_$type$ }
-		multiply_key = { lhs = BG_$type$ which = Building_$type$ }
-		multiply_key = { lhs = CL_$type$ which = Building_$type$ }
-		multiply_key = { lhs = BU_$type$ which = Building_$type$ }
-		
-		divide_key = { lhs = SF_$type$ which = Tmp_0 }
-		divide_key = { lhs = RE_$type$ which = Tmp_0 }
-		divide_key = { lhs = NM_$type$ which = Tmp_0 }
-		divide_key = { lhs = NO_$type$ which = Tmp_0 }
-		divide_key = { lhs = BG_$type$ which = Tmp_0 }
-		divide_key = { lhs = CL_$type$ which = Tmp_0 }
-		divide_key = { lhs = BU_$type$ which = Tmp_0 }
-		
-		multiply_key = { lhs = SF_$type$ value = 10 }
-		multiply_key = { lhs = RE_$type$ value = 10 }
-		multiply_key = { lhs = NM_$type$ value = 10 }
-		multiply_key = { lhs = NO_$type$ value = 10 }
-		multiply_key = { lhs = BG_$type$ value = 10 }
-		multiply_key = { lhs = CL_$type$ value = 10 }
-		multiply_key = { lhs = BU_$type$ value = 10 }
-	}
+ if = { limit = { check_key = { lhs = Tmp_0 value = 0.001 } }
+  if = { limit = { NOT = { check_key = { lhs = Building_$type$ value = 20000 } } }
+   Infra_DoShareNormalizedClass = { type = $type$ class = SF scale = 100 threshold = 20000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = NM scale = 100 threshold = 20000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = RE scale = 100 threshold = 20000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = NO scale = 100 threshold = 20000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = BG scale = 100 threshold = 20000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = CL scale = 100 threshold = 20000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = BU scale = 100 threshold = 20000 }
+  }
+  else_if = { limit = { NOT = { check_key = { lhs = Building_$type$ value = 200000 } } }
+   Infra_DoShareNormalizedClass = { type = $type$ class = SF scale = 10 threshold = 200000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = NM scale = 10 threshold = 200000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = RE scale = 10 threshold = 200000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = NO scale = 10 threshold = 200000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = BG scale = 10 threshold = 200000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = CL scale = 10 threshold = 200000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = BU scale = 10 threshold = 200000 }
+  }
+  else = {
+   Infra_DoShareNormalizedClass = { type = $type$ class = SF scale = 1 threshold = 2000000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = NM scale = 1 threshold = 2000000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = RE scale = 1 threshold = 2000000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = NO scale = 1 threshold = 2000000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = BG scale = 1 threshold = 2000000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = CL scale = 1 threshold = 2000000 }
+   Infra_DoShareNormalizedClass = { type = $type$ class = BU scale = 1 threshold = 2000000 }
+  }
+ }
+}
+
+# Normalization in scaled percentage space. Prefer scaling numerator (exact denominator);
+# if numerator could overflow, scale denominator instead. Conservative limits leave headroom.
+Infra_DoShareNormalizedClass = {
+ set_key = { lhs = $class$_$type$ which = Building_$type$Share$class$ }
+ if = { limit = { check_key = { lhs = $class$_$type$ value = $threshold$ } }
+  set_key = { lhs = Tmp_2 which = Tmp_0 }
+  divide_key = { lhs = Tmp_2 value = $scale$ }
+  divide_key = { lhs = $class$_$type$ which = Tmp_2 }
+ }
+ else = {
+  multiply_key = { lhs = $class$_$type$ value = $scale$ }
+  divide_key = { lhs = $class$_$type$ which = Tmp_0 }
+ }
+ multiply_key = { lhs = $class$_$type$ which = Building_$type$ }
+ divide_key = { lhs = $class$_$type$ value = $scale$ }
 }
 
 Infra_SetFillInfra = {
