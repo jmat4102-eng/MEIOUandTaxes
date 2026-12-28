@@ -392,15 +392,16 @@ Post_Influence = {
 		limit = {
 			check_key = { lhs = Tmp_0 value = 75 } # Hard total influence cap
 		}
-		set_key = { lhs = Tmp_1 value = 75 }
-		set_key = { lhs = Tmp_2 which = Tmp_0 }
-		divide_key = { lhs = Tmp_2 which = Tmp_1 }
+		set_key = { lhs = Tmp_2 value = 75 }
+		divide_key = { lhs = Tmp_2 which = Tmp_0 }
 		multiply_key = { lhs = Post_S0Influence which = Tmp_2 }
 		multiply_key = { lhs = Post_S1Influence which = Tmp_2 }
 		multiply_key = { lhs = Post_S2Influence which = Tmp_2 }
 		multiply_key = { lhs = Post_S3Influence which = Tmp_2 }
 		multiply_key = { lhs = Post_S4Influence which = Tmp_2 }
-		set_key = { lhs = Tmp_0 value = 75 }
+		# Use actual rounded slot total for local share and normalized fees.
+		set_key = { lhs = Tmp_0 value = 0 }
+		Post_Effect = { Effect=Post_Influence1 }
 	}
 	Post_Effect = { Effect=Post_Influence2 }
 	set_key = { lhs = Post_ForeignInfluence which = Tmp_0 }
