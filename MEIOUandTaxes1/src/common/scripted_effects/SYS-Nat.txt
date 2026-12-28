@@ -679,6 +679,13 @@ Nat_SumStats = {
 			change_key = { lhs = StatePropertyTotal which = PREV }
 			change_key = { lhs = PropertyTotal which = PREV }
 			change_key = { lhs = StatePropertyTotalModified which = PREV }
+			change_key = { lhs = StatePropertyAgriculture which = PREV }
+			change_key = { lhs = StatePropertyForestry which = PREV }
+			change_key = { lhs = StatePropertyExtraction which = PREV }
+			change_key = { lhs = StatePropertyFishery which = PREV }
+			change_key = { lhs = StatePropertyIndustrial which = PREV }
+			change_key = { lhs = StatePropertyCommercial which = PREV }
+			change_key = { lhs = StatePropertyAcademic which = PREV }
 			if = {
 				limit = {
 					OR = {
@@ -1020,13 +1027,6 @@ Nat_SumStats = {
 				change_key = { lhs = CL_SpendInfra which = PREV }
 				change_key = { lhs = TaxD_CL_Flow which = PREV }
 
-				change_key = { lhs = StatePropertyAgriculture which = PREV }
-				change_key = { lhs = StatePropertyForestry which = PREV }
-				change_key = { lhs = StatePropertyExtraction which = PREV }
-				change_key = { lhs = StatePropertyFishery which = PREV }
-				change_key = { lhs = StatePropertyIndustrial which = PREV }
-				change_key = { lhs = StatePropertyCommercial which = PREV }
-				change_key = { lhs = StatePropertyAcademic which = PREV }
 
 
 			}
