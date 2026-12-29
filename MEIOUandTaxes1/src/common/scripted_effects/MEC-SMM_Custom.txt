@@ -4552,7 +4552,7 @@ smm_recalc_mapmode_2 = { ## %%% 512-choice ## resets mapmode according to smm_ty
 												isValidEmpty = yes
 												has_province_flag = smm
 											}
-											set_var_from_key = { var=calcvar_L key=Land_Soil }
+											set_var_from_key = { var=calcvar_L key=Land_SoilD }
 										}
 										smm_scale_get_maxmin = { var=calcvar_L }
 										every_province = {

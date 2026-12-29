@@ -1788,7 +1788,6 @@ Prod_GrowingPeriod_2 = {
 }
 Prod_SoilFactor_2 = {
     set_key = { lhs = Tmp_5 which = Land_Soil }
-	multiply_key = { lhs = Tmp_5 value = 0.01 }
 
     sqrt_effect = { which = Tmp_5 }
 
